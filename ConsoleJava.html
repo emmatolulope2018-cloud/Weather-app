@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConsoleJava</title>
+    <script
+    src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-200">
+    <script>
+        function introduce (food,color) {
+            console.log(`my favorite food is ${food} and my favorite color is ${color}`);
+        }
+        introduce ("rice", "red"); 
+        // Challenge 2 - Array + Loop
+        let fruits = ["Mango", "Pineapple", "Banana"];
+        for (let i = 0; i <fruits.length; i++) {
+            console.log (fruits[i]);
+        }
+        // Challenge 3 Array + Loop 
+        let foods = ["Rice", "Beans", "Indomie", "Bread", "Tea",];
+        for (let i = 0; i <foods.length; i++) {
+            console.log  (foods[i]);
+        }
+        // Challenge 4
+        let countries = ["Nigeria", "Ghana", "USA", "France",];
+        function printCountries(countries) {
+        for (let i = 0; i <countries.length; i++) {
+            console.log (`country: ${countries[i]}`);
+        }
+    }
+    printCountries(countries);
+    // Challenge 5 Arrays + filter
+    let numbers = [5, 12, 8, 130, 44, 3, 21, 26, 55, 44, 12];
+    function getBigNumbers (numbers) {
+        let result = numbers.filter (function(number) {
+        return number > 10
+        });
+    console.log (result);
+    }
+    getBigNumbers (numbers);
+    // Challenge 6 Arrays + function + loop
+
+    // STEP 1 Arrays
+   let students = [
+    { name: "John", grade: 85},
+     { name: "Mary", grade: 72},
+      { name: "Peter", grade: 91},
+       { name: "Amina", grade: 60}
+   ]
+    // STEP 2 Function
+    function printResults (students){
+        for (let i = 0; i <students.length; i++){
+            console.log(`${students[i].name} got and scored ${students[i].grade}`);
+        }
+    }
+    printResults(students);
+    </script>
+</body>
+</html>

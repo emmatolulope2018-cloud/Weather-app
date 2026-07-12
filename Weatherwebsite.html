@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WeatherWebsite</title>
+        <script 
+        src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-400 to-purple-500 flex justify-center
+items-center h-screen">
+<div class="bg-gradient-to-br from-green-100 to-yellow-200 p-6 rounded-xl shadow-lg w-96 text-center">
+        <h1 class="text-3xl font-bold text-black mb-6">Weather Website</h1>
+        <input type="text" id="cityInput" placeholder="Enter city name..." class="w-full  border p-2 rounded-xl mb-4 text-center outline-none font-semibold text-sm">
+        <button id="btn" class="bg-green-400 rounded-xl w-full text-center text-white font-semibold rounded-xl py-2 hover:bg-green-500">Get Weather!</button>
+        <!-- LOADING STATE-->
+        <p id="loading" class="text-blue-500 hidden">Loading weather data...</p>
+        <!-- WEATHER RESULT -->
+        <div id="weatherResult" class="hidden">
+        <h2 id="cityName" class="text-2xl font-bold text-black mb-2"></h2>
+        <p id="temperature" class="text-5xl font-bold text-blue-500 mb-2"></p>
+        <p id="description" class="text-gray-600 text-lg capitalize mb-2"></p>
+        <p id="humidity" class="text-gray-500"></p>
+        <p id="wind" class="text-gray-500"></p>
+        </div>
+        <!-- ERROR -->
+<p id="error" class="text-red-600 hidden">City not found! Try again.</p>
+</div>
+ <script>
+let btn = document.getElementById("btn");
+ let cityInput = document.getElementById("cityInput");
+ let weatherResult = document.getElementById("weatherResult");
+ let cityName = document.getElementById("cityName");
+ let temperature = document.getElementById("temperature");
+ let description = document.getElementById("description");
+ let humidity = document.getElementById("humidity");
+ let wind = document.getElementById("wind");
+let loading = document.getElementById("loading");
+let error = document.getElementById("error");
+
+ let apiKey = "10be3b3a28b7c54fa602c7a673f9f49d";
+
+ async function getWeather() {
+        let city = cityInput.value;
+        // Check if user typed something 
+        if (!city) {
+               error.innerText = "Please enter a city name!";
+               error.classList.remove("hidden");
+               return;
+        }
+        // Hide previous results
+        weatherResult.classList.add("hidden");
+        error.classList.add("hidden");
+        // Show loading
+        loading.classList.remove("hidden");
+
+        try {
+let response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`);
+let data = await response.json();
+       // Hide loading
+       loading.classList.add("hidden");
+        if (data.cod === "404") {
+                error.innerText = "City not found! Please try again.";
+                error.classList.remove("hidden");
+        } else {
+                // Destructuring the data (ES6!)
+                let { name } = data;
+                let { temp, humidity: hum } = data.main;
+                let { description: desc } = data.weather[0];
+                let { speed } = data.wind;
+                let { country } = data.sys;
+                // Display results
+               cityName.innerText = `📍 ${name}, ${country}`;
+            temperature.innerText = `${Math.round(temp)}°C`;
+            description.innerText = desc;
+            humidity.innerText = `💧 Humidity: ${hum}%`;
+            wind.innerText = `Wind speed: ${speed} m/s`;
+            
+            weatherResult.classList.remove("hidden"); 
+        }
+        }catch(error) {
+                loading.classList.add("hidden");
+                error.innerText = "No internet connection. Please try again!";
+                error.classList.remove("hidden");
+        }
+}
+ btn.addEventListener("click", getWeather);
+ // Also search when user presses Enter key!
+ cityInput.addEventListener("keypress", function(e) {
+        if (e.key === "Enter") {
+                getWeather();
+        }
+});
+        </script>
+</body>
+</html>

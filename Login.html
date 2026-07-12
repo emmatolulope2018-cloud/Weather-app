@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+<script
+    src="https://cdn.tailwindcss.com"></script>
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+     <!-- NAVBAR -->
+     <header class="bg-white">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="ArtisanLocator.html" class="text-2xl font-bold text-gray-800 flex justify-center items-center">
+        <img src="Images/icons8-location-pin-50 orange.png" class="w-10">Artisan <span class="text-red-600">Locator</span></a>
+    </div>
+    </header>
+<section class="min-h-screen bg-white p-1 flex items-center justify-center">
+    <div class="w-full max-w-7xl bg-white rounded-xl overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-2">
+        <!-- LEFT SIDE -->
+    <div class="relative hidden lg:flex flex-col justify-between p-12 bg-black">
+        <!-- BG-IMAGE -->
+    <img src="Images/Group-mechs,tailor,plumber.png" class="w-full absolute inset-0 h-full object-cover opacity-40">
+    <!-- OVERLAY -->
+     <div class="absolute inset-0 bg-black/0"></div>
+     <!-- CONTENT -->
+      <div class="relative z-10">
+        <h1 class="text-6xl pt-20 font-bold text-white leading-tight">Welcome <span class="text-orange-600 block">Back!</span></h1>
+        <p class="text-gray-300 text-xl mt-6 max-w-md leading-relaxed font-semibold">Sign in to continue connecting with skilled artisans near you.</p>
+      </div>
+    <!-- BOTTOM -->
+    <div class="relative z-10 flex items-center gap-4">
+        <div class="w-14 h-14 rounded-full border border-orange-500 flex items-center justify-center">
+            <i class="fa-solid fa-shield text-orange-500 text-2xl"></i>
+        </div>
+        <p class="text-white text-lg font-semibold">Trusted artisans. Quality work.<br>Peace of mind.</p>
+    </div>
+    </div>
+    <!-- RIGHT SIDE -->
+    <div class="p-8 lg:p-16">
+        <h2 class="text-5xl font-bold text-gray-900 pt-20">Log in to your account</h2>
+        <p class="text-gray-500 text-xl mt-3 font-semibold">Welcome back! Please enter your details.</p>
+        
+    <!-- FORM -->
+     <form class="mt-10 space-y-6">
+    <!-- EMAIL -->
+     <div class="border border-gray-400 rounded-xl px-5 py-3 flex items-center gap-4">
+        <i class="fa-regular fa-envelope text-gray-400"></i>
+        <input type="email" placeholder="Email address"
+        class="w-full outline-none text-lg">
+     </div>
+     <!-- PASSWORD -->
+     <div class="border border-gray-400 rounded-xl px-5 py-3 flex items-center gap-4">
+        <i class="fa-solid fa-lock text-gray-400"></i>
+        <input type="password" placeholder="Password"
+        class="w-full outline-none text-lg">
+        <i class="fa-regular fa-eye-slash text-gray-400 cursor-pointer"></i>
+     </div>
+     <!-- FORGOT PASSWORD -->
+      <div class="text-right">
+        <a href="#" class="text-orange-600 font-medium">Forgot password?</a>
+      </div>
+      <button class="w-full bg-orange-600 hover:bg-orange-700 transition text-white text-xl font-semibold py-3 rounded-xl">Log In</button>
+    <!-- DIVIDER -->
+     <div class="flex items-center gap-4">
+        <div class="flex-1 h-[1px] bg-gray-300"></div>
+     </div>
+     <!-- SOCIAL -->
+<div class="space-y-5">
+    <button class="w-full border border-gray-300 rounded-xl py-3 text-xl font-semibold text-gray-600 hover:bg-gray-100">Google</button>
+     <button type="button"
+     class="w-full border border-gray-300 rounded-xl py-3 text-xl font-semibold text-blue-500 hover:bg-gray-100">Facebook</button>
+</div>
+<!-- SIGN UP -->
+ <p class="text-center text-gray-600 text-lg font-semibold">Don't have an account? <a href="Sign Up.html" class="text-orange-600"> Sign up</a></p>
+     </form>
+    </div>
+</div>
+</section>
+</body>
+</html>

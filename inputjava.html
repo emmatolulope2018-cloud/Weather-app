@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DOM MANIPULATION</title>
+        <script 
+        src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-200 flex justify-center items-center h-screen">
+        <div class="bg-white shadow-lg rounded-xl w-80 p-8 my-4">
+       <h1 id="result" class="text-5xl font-bold text-center mb-5">0</h1>
+       <input type="number" id="num1" placeholder="First number" 
+       class="outline-none w-full border border-gray-300 py-2
+       rounded-lg text-center text-sm font-semibold p-2 mb-3"><br>
+       <input type="number" id="num2" placeholder="Second number"
+        class="outline-none w-full border border-gray-300 py-2
+       rounded-lg text-center text-sm font-semibold p-2 mb-3"><br>
+       <div class="grid grid-cols-2 gap-3">
+       <button id="addBtn" class="rounded-lg bg-green-500 hover:bg-green-600 text-small
+        text-white font-semibold py-1">Add +</button>
+        <button id="subtractBtn" class="rounded-lg bg-orange-500 hover:bg-orange-600 text-small
+        text-white font-semibold py-1">Subtract -</button>
+        <button id="multiplyBtn" class="rounded-lg bg-gray-800 hover:bg-gray-950 text-small
+        text-white font-semibold py-1">Multply x</button>
+        <button id="divideBtn" class="rounded-lg bg-blue-500 hover:bg-blue-600 text-small
+        text-white font-semibold py-1">Divide /</button> 
+</div>
+</div>
+<div class="ml-4 bg-white p-8 rounded-xl shadow-lg w-96 text-center">
+        <h1 class="text-2xl font-bold text-gray-800 mb-4">Random Joke Generator</h1>
+        <p id="joke" class="text-gray-600 text-lg font-semibold mb-6">Click the button for joke!</p>
+        <button id="btn" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-xl text-white font-semibold">Get Joke!</button>
+</div>
+       <script>
+        let result = document.getElementById("result");
+        let num1 = document.getElementById("num1");
+        let num2 = document.getElementById("num2");
+         let joke = document.getElementById("joke");
+        let addBtn = document.getElementById("addBtn");
+        let subtractBtn = document.getElementById("subtractBtn");
+        let multiplyBtn = document.getElementById("multiplyBtn");
+        let divideBtn = document.getElementById("divideBtn");
+        let btn = document.getElementById("btn");
+        //
+        addBtn.addEventListener("click", function() {
+                let sum = Number(num1.value) + Number(num2.value);
+                result.innerText = `Result: ${sum}`;
+        });
+        //
+        subtractBtn.addEventListener("click", function() {
+                let diff = Number(num1.value) - Number(num2.value);
+                result.innerText = `Result: ${diff}`;
+        });
+        //
+        multiplyBtn.addEventListener("click", function() {
+                let product = Number(num1.value) * Number(num2.value);
+                result.innerText = `Result: ${product}`;
+        });
+        //
+        divideBtn.addEventListener("click", function() {
+                let quotient = Number(num1.value) / Number(num2.value);
+                result.innerText = `Result: ${quotient}`;
+        });
+        //
+        async function getJoke() {
+                try {
+        let response = await fetch("https://official-joke-api.appspot.com/random_joke");
+                let data = await response.json();
+                joke.innerText = data.setup + "..." + data.punchline;
+                     
+        } catch(error) {
+                joke.innerText = "Oops! something went wrong. Try again!";
+}
+        }
+         btn.addEventListener("click", getJoke);
+       </script>
+</body>
+</html>

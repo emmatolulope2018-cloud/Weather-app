@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Find Artisans
+    </title>
+     <script
+    src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+    <!-- NAVBAR -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-lg border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-5 lg:px-10">
+        <div class="flex items-center justify-between h-20">
+            <!-- LOGO -->
+         <h1 class="text-xl font-extrabold text-white flex justify-center items-center">
+        <img src="Images/icons8-location-pin-50 orange.png" class="w-10">Artisan <span class="text-orange-500">Locator</span></h1>
+        <!-- DESKTOP MENU-->
+         <ul class="hidden lg:flex items-center gap-6 font-extrabold text-sm">
+              <li><a href="#" class="hover:text-orange-600">Home</a></li>
+              <li><a href="#" class="text-orange-600 hover:text-white">Categories</a></li>
+              <li><a href="#" class="hover:text-orange-600">How It Works</a></li>
+              <li><a href="#" class="text-orange-600 hover:text-white">Find Artisans</a></li>
+              <li><a href="#" class="hover:text-orange-600">Become an Artissan</a></li>
+               <li><a href="#" class="text-orange-600 hover:text-white">About Us</a></li>
+                <li><a href="#" class="hover:text-orange-600">Contact</a></li>
+         </ul>
+           <!-- RIGHT -->
+<div class="hidden md:flex items-center gap-5">
+    <div class="flex items-center gap-2 font-bold text-sm">
+        <img src="Images/icons8-location-pin-50 orange.png" class="w-8">
+        <h3 class="text-white hover:text-orange-600">Ado-Ekiti, Nigeria</h3>
+    <img src="Images/IMG_6945.jpeg" class="w-10 h-10 rounded-full border-2 border-orange-600">
+    </div>
+</div>
+<button id="menuBtn" class="lg:hidden text-2xl font-bold">
+    <i class="fa-solid fa-bars"></i>
+</button>
+    </div>
+    </div>
+</nav> 
+<!-- MOBILE MENU -->
+ <div id="mobileMenu" class="hidden fixed top-20 left-0 w-full bg-[#111] z-40 border-b border-gray-800">
+    <div class="flex flex-col p-5 gap-4 font-extrabold text-sm">
+        <a href="#" class="hover:text-orange-600">Home</a>
+              <a href="#" class="text-orange-600 hover:text-white">Categories</a>
+              <a href="#" class="hover:text-orange-600">How It Works</a></li>
+              <a href="#" class="text-orange-600 hover:text-white">Find Artisans</a>
+              <a href="#" class="hover:text-orange-600">Become an Artissan</a>
+            <a href="#" class="text-orange-600 hover:text-white">About Us</a>
+            <a href="#" class="hover:text-orange-600">Contact</a>
+    </div>
+ </div>
+ <!-- HERO SECTION -->
+  <section class="relative pt-32 pb-20 bg-cover bg-center"
+  style="background-image: url('Images/find\ artisans.png');">
+  <div class="absolute inset-0 bg-black/70"></div>
+  <div class="relative z-10 max-w-7xl mx-auto px-5 lg:px-10">
+    <div class="max-w-3xl">
+    <h1 class="text-5xl md:text-6xl font-bold leading-tight">Find Trusted <span class="text-orange-600">Artisans</span><br>Near<span class="text-orange-600"> You</span></h1>
+    <p class="text-gray-500 text-lg md:text-xl mt-6 font-semibold">Search and connect with skilled professionals for all your home and business needs.</p>
+  </div>
+<!-- SEARCH BOX -->
+ <div class="mt-10 rounded-2xl overflow-hidden shadow-2xl">
+    <div class="grid grid-cols-1 md:grid-cols-4 p-2 gap-2">
+        <input type="text" placeholder="What service do you need?"
+        class="px-4 py-4 text-black font-semibold outline-none border-b lg:border-b-0 lg:border-r rounded-2xl">
+        <input type="text" placeholder="Enter your location"
+        class="px-4 py-4 text-black outline-none border-b lg:border-b-0 lg:border-r font-semibold rounded-2xl">
+        <select class="px-4 py-4 text-black outline-none border-b lg:border-b-0 lg:border-r rounded-2xl font-semibold">
+            <option class="font-semibold text-sm">Within 10 km</option>
+            <option class="font-semibold text-sm">Within 20 km</option>
+            <option class="font-semibold text-sm">Within 50 km</option>
+        </select>
+        <button class="bg-orange-600 px-4 py-4 rounded-2xl hover:bg-orange-500 font-semibold"><i class="fa-solid fa-magnifying-glass mr-2"></i>Search</button>
+    </div>
+ </div>
+ </div>
+  </section>
+  <!-- MAIN CONTENT -->
+   <section class="max-w-7xl mx-auto px-5 lg:px-10 py12">
+    <div class="grid lg:grid-cols-4 gap-8">
+        <!-- SIDEBAR -->
+    <aside class="hidden lg:block bg-[#111] rounded-2xl p-6 border border-gray-800 h-fit">
+    <div class="flex justify-between items-center">
+        <h3 class="text-xl font-bold">Filters</h3>
+        <button class="text-orange-600 font-semibold">Clear</button>
+    </div>
+    <hr class="my-5 border-gray-300">
+    <h4 class="font-semibold mb-4">Category</h4>
+    <div class="space-y-3 text-gray-400 text-sm font-semibold">
+        <label class="block flex gap-2">
+            <input type="checkbox" class="bg-black">Electrician
+        </label>
+        <label class="block flex gap-2">
+            <input type="checkbox">Plumber
+        </label>
+        <label class="block flex gap-2">
+            <input type="checkbox">Carpenter
+        </label>
+        <label class="block flex gap-2">
+            <input type="checkbox">Tailor
+        </label>
+        <label class="block flex gap-2">
+            <input type="checkbox">Mechanic
+        </label>
+        <label class="block flex gap-2">
+            <input type="checkbox">Cleaner
+        </label>
+    </div>
+    <div class="rounded-xl py-2 px-6 bg-black border border-gray-600 text-gray-200 text-sm mt-2 text-center">Price Range</div>
+    </aside>
+    </div>
+   </section>
+<script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    menuBtn.addEventListener("click", ()=> {
+        mobileMenu.classList.toggle("hidden");
+    });
+</script>
+</body>
+</html>

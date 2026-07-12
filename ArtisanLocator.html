@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Artisan Locator</title>
+    <script
+    src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body class="bg-gray-50">
+    <!-- NAVBAR -->
+     <header class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-gray-800 flex justify-center items-center">
+        <img src="Images/icons8-location-pin-50 orange.png" class="w-10">Artisan <span class="text-orange-500">Locator</span></h1>
+            <nav class="hidden md:flex gap-6 text-gray-900 font-bold">
+                <a href="#">Home</a>
+                <a href="#" class="text-orange-500">Find Artisans</a>
+                <a href="How It Works.html">How It Works</a>
+                <a href="#" class="text-orange-500">Become An Artisan</a>
+                <a href="#" class="text-black">About Us</a>
+                <a href="#" class="text-orange-500">Contact</a>
+            </nav>
+            <div class="hidden md:flex gap-4">
+                <button class="border border-black text-black py-1 px-4 rounded-xl font-bold hover:scale-95"><a href="Login.html">Log In</a></button>
+                <button class="bg-orange-500 py-2 px-4 rounded-xl text-white font-bold hover:bg-red-500 hover:scale-95"><a href="Sign Up.html">Sign Up</a></button>
+            </div>
+        </div>
+     </header>
+     <!-- HERO SECTION -->
+      <section
+      style="background-image: url('Images/artisans.png');"
+      class="bg-cover bg-cover h-screen relative">
+        <div class=" px-6 grid md:grid-cols-2 gap-10 items-center py-16">
+            <div class="absolute inset-0 bg-black/50"></div>
+            <!-- LEFT -->
+             <div class="relative flex items-center justify-center h-full text-center">
+                <div>
+                <h1 class="text-4xl md:text-7xl font-bold text-white leading-tight">Find Trusted Artisans</h1>
+                <h1 class="text-orange-500 text-4xl md:text-6xl font-bold ">Near You</h1>
+                
+                <p class="mt-4 text-white text-1xl font-semibold">Easily connect with verified electricians, plumbers, carpenters, tailors and more in your area.
+                    <br>Connecting you with verified electricians, plumbers, carpenters, and more in your area, even at your door step.</p>
+                <!-- SEARCH BAR -->
+                 <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                 <input type="text" placeholder="What service do you need?"
+                 class="flex-1 px-4 py-3 rounded-xl">
+                 <input type="text" placeholder="Your Location"
+                 class="flex-1 px-4 py-3 rounded-xl">
+                 <button class="bg-orange-500 text-white px-6 py-2 rounded-xl font-semibold hover:bg-orange-500 hover:scale-95">Search →</button>
+                 </div>
+                 <div class="mt-6 flex flex-col sm:flex-row gap-3 mb-4">
+                    <button class="bg-orange-500 text-white px-6 py-2 rounded-xl font-semibold hover:bg-red-500 hover:scale-95">Find an Artisan →</button> 
+                    <button class="border border-white text-white px-6   font-semibold rounded-xl py-2 hover:text-black hover:bg-white hover:scale-95">Become an Artisan →</button>
+                 </div>
+                 </div>
+             </div>
+            </div>
+        </div>
+      </section>
+      <!-- USERS -->
+<section class="px-16 bg-white">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-2 py-2">
+        <div class="flex gap-8 bg-white p-2 items-center justify-center rounded-xl shadow-sm hover:bg-red-200 hover:scale-95">
+            <div class="bg-red-500 rounded-full p-2 w-12 h-12 justify-center items-center "><img src="Images/icons8-explore-28.png"></div>
+            <h3 class="text-black font-bold text-xxl text-center">5,000+ <br> <span class="text-sm text-gray-800 font-semibold">Verified Artisans</span></h3>
+        </div>
+        <div class="flex gap-8 bg-white p-2 items-center justify-center rounded-xl shadow-sm hover:bg-blue-200 hover:scale-95">
+            <div class="bg-blue-500 rounded-full p-2 w-12 h-12 justify-center items-center "><img src="Images/icons8-group-28.png"></div>
+            <h3 class="text-black font-bold text-xxl text-center">20,000+ <br> <span class="text-sm text-gray-800 font-semibold">Happy Customers</span></h3>
+        </div>
+       <div class="flex gap-8 bg-white p-2 items-center justify-center rounded-xl shadow-sm hover:bg-green-200 hover:scale-95">
+            <div class="bg-green-500 rounded-full p-2 w-12 h-12 justify-center items-center "><img src="Images/icons8-location-pin-28.png"></div>
+            <h3 class="text-black font-bold text-xxl text-center">50+ <br> <span class="text-sm text-gray-800 font-semibold">Cities Covered</span></h3>
+       </div>
+        <div class="flex gap-8 bg-white p-2 items-center justify-center rounded-xl shadow-sm hover:bg-yellow-200 hover:scale-95">
+            <div class="bg-yellow-500 rounded-full p-2 w-12 h-12 justify-center items-center "><img src="Images/icons8-star-28.png"></div>
+            <h3 class="text-black font-bold text-xxl text-center">4.8/5<br> <span class="text-sm text-gray-800 font-semibold">Average Rating</span></h3>
+        </div>
+    </div>
+</section>
+<section class=" px-16 bg-white">
+        <h3 class="text-xl font-bold text-gray-600 text-center py-4">Popular Services</h3>
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-1">
+            <div class="flex flex-col items-center bg-red-200 hover:scale-95 p-2 text-sm font-semibold rounded-xl"><img src="Images/icons8-energy-48.png">Electrician</div>
+            <div class="flex flex-col items-center bg-blue-200 hover:scale-95 p-2 text-sm font-semibold rounded-xl"><img src="Images/icons8-tap-48.png">Plumber</div>
+            <div class="flex flex-col items-center bg-green-200 hover:scale-95 p-2 text-sm font-semibold rounded-xl"><img src="Images/icons8-sewing-machine-48.png">Tailor</div>
+            <div class="flex flex-col items-center bg-yellow-200 hover:scale-95 p-2 text-sm font-semibold rounded-xl"><img src="Images/icons8-hammer-48.png">Carpenter</div>
+            <div class="flex flex-col items-center bg-purple-200 hover:scale-95 p-2 text-sm font-semibold rounded-xl"><img src="Images/icons8-ac-48.png">AC Technician</div>
+            <div class="flex flex-col items-center bg-blue-200 hover:scale-95 p-2 text-sm font-semibold rounded-xl"><img src="Images/icons8-broom-48.png">Cleaner</div>
+    </div>
+    <div class="flex justify-center items-center py-6">
+        <button class="border border-orange-500 text-orange-500 font-bold p-2 px-5 rounded-lg py-2 hover:scale-95">View All Services →</button>
+    </div>
+</section>
+<section class="bg-white px-16">
+    <h3 class="text-xl font-bold text-gray-600 text-center py-4">How It Works</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 space-x-6 text-center pb-12 p-10">
+         <div class="flex flex-col items-center">
+        <div class=" rounded-full bg-red-50 p-4 mb-4"><img src="Images/icons8-search-48.png"></div>
+        <h3 class="font-bold text-xl text-black">1. Search</h3>
+        <p class="text-gray-600 text-sm font-semibold">Find arstisans near you</p>
+    </div>
+     <div class="flex flex-col items-center">
+        <div class=" rounded-full bg-blue-50 p-4 mb-4"><img src="Images/icons8-star-48.png"></div>
+        <h3 class="font-bold text-xl text-black">2. compare</h3>
+        <p class="text-gray-600 text-sm font-semibold">Check ratings and reviews</p>
+    </div>
+     <div class="flex flex-col items-center">
+        <div class=" rounded-full bg-green-50 p-4 mb-4"><img src="Images/icons8-callback-48.png"></div>
+        <h3 class="font-bold text-xl text-black">3. Hire</h3>
+        <p class="text-gray-600 text-sm">Contact and get the job done</p>
+    </div>
+    </div>
+</section>
+<!-- FEATURED ARSTISANS -->
+ <section class="py-6">
+        <h3 class="text-2xl text-gray-600 font-bold text-center py-4">Featured Artisans</h3>
+        <p class="text-gray-500 font-semibold text-1xl text-center mb-4">A close look at some of our Artisans</p>
+    <div class="grid md:grid-cols-4 gap-6 px-6">
+        <!-- CARD -->
+         <div class="flex gap-2 bg-white p-2 rounded-xl shadow-lg hover:scale-95">
+            <img src="Images/elect.png" class="w-20 h-22 rounded-full">
+            <ul class="space-y-1 font-semibold">
+            <li class="font-semibold">John Electric</li>
+            <li class="text-gray-700 font-semibold text-sm">Electrician</li>
+            <li class="text-gray-700 font-semibold text-sm">Abuja, Nigeria</li>
+            <p>⭐⭐⭐⭐☆</p>
+            <button class="bg-orange-500 px-8 p-1 text-white font-semibold rounded-lg">Contact</button>
+            </ul>
+         </div>
+         <div class="flex gap-2 bg-white p-2 rounded-xl shadow-lg hover:scale-95">
+            <img src="Images/plumber.png" class="w-20 h-22 rounded-full">
+            <ul class="space-y-1 font-semibold">
+            <li class="font-semibold">Mary Plumber</li>
+            <li class="text-gray-700 font-semibold text-sm">Plumber</li>
+            <li class="text-gray-700 font-semibold text-sm">Kano, Nigeria</li>
+            <li>⭐⭐⭐⭐</li>
+            <button class="bg-orange-500 px-8 p-1 text-white font-semibold rounded-lg">Contact</button>
+            </ul>
+         </div>
+         <div class="flex gap-2 bg-white p-2 rounded-xl shadow-lg hover:scale-95">
+            <img src="Images/carpenter.png" class="w-20 h-22 rounded-full">
+            <ul class="space-y-1 font-semibold">
+            <li class="font-semibold">Joe Carpenter</li>
+            <li class="text-gray-700 font-semibold text-sm">Carpenter</li>
+            <li class="text-gray-700 font-semibold text-sm">Lagos, Nigeria</li>
+            <li>⭐⭐⭐⭐</li>
+            <button class="bg-orange-500 px-8 p-1 text-white font-semibold rounded-lg">Contact</button>
+            </ul>
+         </div>
+          <div class="flex gap-2 bg-white p-2 rounded-xl shadow-lg hover:scale-95">
+            <img src="Images/tailor.png" class="w-20 h-22 rounded-full">
+            <ul class="space-y-1">
+            <li class="font-semibold">Lilian Tailor</li>
+            <li class="text-gray-700 font-semibold text-sm">Tailor</li>
+            <li class="text-gray-700 font-semibold text-sm">Ado Ekiti, Nigeria</li>
+            <li>⭐⭐⭐⭐☆</li>
+            <button class="bg-orange-500 px-8 p-1 text-white font-semibold rounded-lg">Contact</button>
+            </ul>
+         </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 bg-gray-800 rounded-xl p-2 py-3 px-20 mx-16 hover:scale-95">
+        <h4 class="font-bold text-xl text-white">Quality work. Trusted professionals. <br><span class="text-sm font-semibold text-white">Your satisfaction is our priority.</span></h4>
+        <button class="px-12 py-2 bg-orange-500 font-semibold text-white rounded-xl text-sm hover:scale-95">Subscribe Today</button>
+    </div>
+ </section>
+    <footer class="bg-gray-800 px-6 py-6">
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-2">
+            <div>
+                 <h1 class="text-xl font-bold text-white flex justify-center items-center mb-4">
+        <img src="Images/icons8-location-50.png" class="w-8">Artisan <span class="text-orange-500 font-bold text-xl">Locator</span></h1>
+        <p class="text-gray-400 text-sm font-semibold mb-4">Connecting you to trusted artisans anytime, anywhere. </p>
+        <div class="flex gap-2 justify-center">
+            <img src="Images/icons8-linkedin-50.png" class="w-6 rounded-full">
+            <img src="Images/icons8-twitter-bird-50.png" class="w-6 rounded-full">
+            <img src="Images/icons8-instagram-50.png" class="w-6 rounded-full">
+            <img src="Images/icons8-facebook-logo-50 (1).png" class="w-6 rounded-full">
+            <img src="Images/icons8-tiktok-50 (1).png" class="w-6 rounded-full">
+        </div>
+            </div>
+            <div>
+                <ul class="space-y-1">
+                    <h3 class="text-gray-200 font-semibold text-xl">Quick Links</h3>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">Home</a></li>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">Find Artisans</a></li>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">Become an Artisan</a></li>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">How It Works</a></li>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">About Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul class="space-y-1">
+                    <h3 class="text-gray-200 font-semibold text-xl">Support</h3>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">Help Center</a></li>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">Safety</a></li>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">Terms of Service</a></li>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">Privacy Policy</a></li>
+                    <li class="text-gray-400 font-semibold text-sm"><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                    <h3 class="text-gray-200 font-semibold text-xl ml-4">Contact Us</h3>
+                     <ul class="space-y-2">
+                    <li class="text-gray-400 font-semibold text-sm flex gap-1"><img src="Images/icons8-call-50.png" class="w-6"><a href="#">+234 907 334 3223</a></li>
+                    <li class="text-gray-400 font-semibold flex gap-1 text-sm"><img src="Images/icons8-message-50.png" class="w-6"><a href="#">hello@artisanlocator.com</a></li>
+                    <li class="text-gray-400 font-semibold text-sm flex gap-1"><img src="Images/icons8-location-pin-50 orange.png" class="w-6"><a href="#">12 Nova road, Ado-Ekiti.</a></li>
+                </ul>
+                </div>
+            <div class="space-y-2">
+                <h3 class="text-gray-200 font-semibold text-xl mb-4">Newsletter</h3>
+                <p class="text-gray-400 font-semibold text-sm pb-4">Subscribe to get updates and<br>tips straight to your inbox.</p>
+                <input type="email" placeholder="Your email address"
+                class="p-2 bg-white text-black rounded-xl outline-none"><br>
+                 <button class="bg-orange-500 px-12 font-semibold text-white rounded-xl text-sm hover:scale-95 py-2">Subscribe Today</button>
+            </div>
+        </div>
+        </footer>
+</body>
+</html>
